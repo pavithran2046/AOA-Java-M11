@@ -1,10 +1,10 @@
 # EX 1A Print All Numbers
 
-## DATE: 24-08-2026
+## DATE: 
 
-### Developed By: Pavithra S
+### Developed By: Pavithran S
 
-### Register Number: 212223220073
+### Register Number: 212223240113
 
 ## AIM:
 
