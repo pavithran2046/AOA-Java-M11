@@ -1,9 +1,9 @@
 # EX 1E Integer Multiplication using Divide and Conquer Approach(Strassen’s algorithm).
 ## DATE: 24-08-2026
 
-### Developed By: Pavithra S
+### Developed By: Pavithran S
 
-### Register Number: 212223220073
+### Register Number: 212223240113
 
 ## AIM:
 
