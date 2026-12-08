@@ -1,9 +1,9 @@
 # EX 1D Sorted Array using Divide and Conquer Approach.
-## DATE: 24-08-2026
+## DATE: 
 
-### Developed By: Pavithra S
+### Developed By: Pavithran S
 
-### Register Number: 212223220073
+### Register Number: 212223240113
 
 ## AIM:
 
